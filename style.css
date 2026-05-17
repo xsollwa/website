@@ -1,0 +1,10 @@
+img {
+    max-width: 200px;
+}
+
+body {
+    text-align: center;
+    font-family: 'Arial';
+    background: blueviolet;
+    color: whitesmoke;
+}
